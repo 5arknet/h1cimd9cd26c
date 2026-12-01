@@ -1,0 +1,14 @@
+{
+ "client_id": "https://raw.githubusercontent.com/5arknet/h1cimd9cd26c/main/client.json",
+ "client_name": "h1-retest",
+ "redirect_uris": [
+  "https://agent.rsjcode.cc/cb"
+ ],
+ "grant_types": [
+  "authorization_code"
+ ],
+ "response_types": [
+  "code"
+ ],
+ "token_endpoint_auth_method": "none"
+}
